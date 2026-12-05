@@ -19,11 +19,6 @@ A **DevDooms** é um time de desenvolvimento focado em criar soluções web para
 Começamos entendendo como o negócio funciona no dia a dia, depois modelamos as regras e só então
 desenhamos as telas, para que o sistema reflita a operação de verdade.
 
-## 🚀 Projetos
-
-| Projeto | Descrição | Stack | Links |
-| --- | --- | --- | --- |
-| **[Quati Beach Sport](https://github.com/DevDooms/quati-beach)** | Protótipo de site e painel administrativo para uma arena de esportes de praia: mapa de quadras, reservas com Pix/cartão, divisão de conta, lista de espera, aulas, torneios, caixa diário e relatórios. | React · Vite · TypeScript · Tailwind | [🌐 Demo](https://quati-beach.vercel.app) · [📦 Código](https://github.com/DevDooms/quati-beach) |
 
 ## 🧭 Como trabalhamos
 
@@ -34,13 +29,8 @@ desenhamos as telas, para que o sistema reflita a operação de verdade.
 
 ## 📫 Contato
 
-Quer um projeto parecido para o seu negócio? Abra uma
-[issue](https://github.com/DevDooms/quati-beach/issues) ou fale com a gente:
-
-- 📧 **E-mail:** `contato@devdooms.com` <!-- TODO: trocar pelo e-mail real -->
-- 💼 **LinkedIn:** `linkedin.com/company/devdooms` <!-- TODO: trocar pelo link real ou remover -->
-
----
+Quer um projeto parecido para o seu negócio? Entre em contato com a gente!
+- 📧 **E-mail:** elizeuantonioq@gmail.com / felipedominguessousa@gmail.com
 
 <div align="center">
 <sub>Equipe DevDooms.</sub>
